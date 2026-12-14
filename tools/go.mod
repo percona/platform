@@ -8,7 +8,7 @@ require (
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0
 	github.com/mwitkow/go-proto-validators v0.3.2
 	golang.org/x/tools v0.53.1-0.20261126161324-9b1bd87ef490
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 	google.golang.org/grpc/cmd/protoc-gen-go-grpc v1.6.2
 	google.golang.org/protobuf v1.37.0-rc.1
 	mvdan.cc/gofumpt v0.12.0
